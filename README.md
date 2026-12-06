@@ -59,6 +59,7 @@ The aim is to develop one system in which different processes interact and influ
 [Repository structure and links to project documentation, experiments, source code and outputs to be added.]
 
 - [Project identity](identity.md)
+- [Project manifesto](manifesto.md)
 
 ---
 
