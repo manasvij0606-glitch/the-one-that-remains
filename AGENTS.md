@@ -10,7 +10,7 @@ This is a student project in a generative art studio. The student works through 
 
 
 
-Read `identity.md` before making creative suggestions.
+Read `identity.md` and `manifesto.md` before making creative suggestions.
 
 
 
