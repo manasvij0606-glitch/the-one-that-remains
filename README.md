@@ -8,7 +8,7 @@
 
 
 
-Made by [Your name] · Computational Yours · Srishti Manipal Institute of Art, Design and Technology · 2026–27
+Made by Manasvi Jain · Computational Yours · Srishti Manipal Institute of Art, Design and Technology · 2026–27
 
 ## The Work
 
