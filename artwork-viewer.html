@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artwork Viewer · The One That Remains</title>
+  <link rel="stylesheet" href="./src/prototype.css">
+  <script type="module" src="./src/artwork-viewer.js"></script>
+  <style>
+    html { scrollbar-gutter: stable; }
+    .workspace { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(8px, 2vw, 24px); }
+    .workspace h2 { font-size: clamp(1.15rem, 2.7vw, 2.1rem); margin-bottom: 9px; }
+    .workspace canvas { aspect-ratio: 3 / 2; border: 1px solid var(--rule); }
+    #artwork { cursor: crosshair; }
+    .workspace .subtle { margin: 7px 0 0; }
+    .controls { align-items: end; }
+    #custom-seed { width: min(45vw, 210px); }
+    .export { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; border-top: 1px solid var(--rule); padding-top: 18px; }
+    .export button { font-size: .84rem; }
+    #downloads a { color: var(--ink); margin-right: 1rem; }
+    #load-error:empty, #downloads:empty, #export-status:empty { display: none; }
+    @media (max-width: 640px) { .workspace { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="eyebrow">THE ONE THAT REMAINS</p><h1>Artwork Viewer</h1></div>
+    </header>
+    <div class="controls">
+      <label for="presets">Named seed<select id="presets"></select></label>
+      <form id="seed-form" novalidate>
+        <label for="custom-seed">Numeric seed</label>
+        <div class="seed-control"><input id="custom-seed" type="number" inputmode="numeric" min="0" max="999999" step="1" required aria-describedby="load-error"><button type="submit">Load seed</button></div>
+      </form>
+      <button id="randomize" type="button">Randomize</button>
+    </div>
+    <div id="load-error" role="status" class="subtle"></div>
+    <div class="controls">
+      <label for="view">Inspection mode<select id="view"></select></label>
+      <label for="scale">Inspection scale<select id="scale"><option value="1">Full</option><option value="2">2× meso crop</option><option value="4">4× micro crop</option></select></label>
+    </div>
+    <div class="workspace">
+      <section aria-labelledby="artwork-label">
+        <h2 id="artwork-label">Final artwork</h2>
+        <canvas id="artwork" width="1500" height="1000" role="img" aria-labelledby="artwork-label" aria-describedby="crop-help"></canvas>
+        <p id="crop-help" class="subtle">Click the artwork to centre a detail crop on the right.</p>
+      </section>
+      <section aria-labelledby="inspection-label">
+        <h2 id="inspection-label">Inspection workspace</h2>
+        <canvas id="inspection" width="1500" height="1000" role="img" aria-labelledby="inspection-label" aria-describedby="inspection-info"></canvas>
+        <p id="inspection-info" class="subtle"></p>
+      </section>
+    </div>
+    <div class="export" aria-label="PNG export">
+      <button id="save-art" type="button">Save full composition PNG</button>
+      <button id="save-inspection" type="button">Save inspection PNG</button>
+      <button id="save-both" type="button">Save both</button>
+    </div>
+    <p id="export-status" class="subtle" role="status"></p>
+    <div id="downloads" class="subtle"></div>
+  </main>
+</body>
+</html>
