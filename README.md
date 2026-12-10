@@ -64,7 +64,7 @@ node serve.mjs
 Open [the local Artwork Viewer](http://127.0.0.1:8080/). To use another port, supply it as the first argument, for example `node serve.mjs 8787`. No package installation or build step is required.
 
 - **Choose and share a seed.** Select a named preset or enter a whole number from **0 to 999999** and choose **Load seed**. The numeric values in the table reproduce their corresponding presets. **Randomize** skips the current value and the twelve reserved preset values. Copy the URL to replay the composition. Legacy named URLs and earlier `wall-…` Randomize links still resolve.
-- **Inspect the composition.** The complete artwork stays on the left. The right panel offers 13 modes and **Full**, **2×** and **4×** scales. Click the complete artwork to set the inspection focus. The selected scale stays in place, and at Full the focus is retained for the next crop. On narrow screens, the panels stack with the full artwork first.
+- **Inspect the composition.** The complete artwork stays on the left. The right panel offers 13 modes and **Full**, **2×** and **4×** scales. Click the complete artwork to set the inspection focus. A click switches Full to **2×** and keeps **2×** or **4×** if already selected. Loading a seed recentres the inspection and restores Full. On narrow screens, the panels stack with the full artwork first.
 - **Export a PNG.** Choose **Save full composition PNG**, **Save inspection PNG** or **Save both**. The controls render fresh **1500 × 1000 px** files. Inspection exports use the selected mode, scale and focus. The renderer accepts explicit dimensions for programmatic export, including **3000 × 2000 px**. Physical print dimensions and target PPI need to be specified and checked separately.
 
 ## Repository
