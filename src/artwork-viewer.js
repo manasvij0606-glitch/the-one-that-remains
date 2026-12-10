@@ -39,6 +39,7 @@ function load(seed) {
   try {
     const scene = loadArtwork(seed);
     focus = origin;
+    scale.value = "1";
     current = scene;
     const { value, name, key } = scene.identity;
     select.value = name ?? "";
@@ -87,6 +88,7 @@ artwork.addEventListener("click", (event) => {
   const x = (event.clientX - box.left - artwork.clientLeft) * artwork.width / artwork.clientWidth;
   const y = (event.clientY - box.top - artwork.clientTop) * artwork.height / artwork.clientHeight;
   focus = artworkPoint(x, y, artwork.width, artwork.height);
+  if (scale.value === "1") scale.value = "2";
   inspect();
 });
 
