@@ -1,46 +1,83 @@
 # The One That Remains
 
-A long-form generative artwork about a surface that carries fragments of past occupations, interventions and environmental change. Its overlapping formations, pigment and fine structures explore what persists, what is concealed and what remains visible.
+**A long-form generative art project**
+
+*The One That Remains* produces original abstract compositions about a surface that carries evidence of occupation, intervention and environmental change. The work asks what can still be read from that surface when the circumstances behind its traces have been lost.
 
 Made by Manasvi Jain · Computational Yours · Srishti Manipal Institute of Art, Design and Technology · 2026–27
 
 [Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/) · [Project identity](identity.md) · [Manifesto](manifesto.md)
 
-## Open the viewer
+## The Work
 
-Use a modern browser with JavaScript, Canvas 2D and Web Crypto. For local preview, run from this directory with Node.js 24:
+The project begins with the identity of an old wall shaped by different periods of occupation. Use leaves marks, exposure changes them, and repair adds another intervention. Restoration can protect part of the surface, obscure earlier evidence or leave a trace of its own.
+
+The compositions explore what remains visible, what is covered and what disappears. A surviving fragment can show that something happened while leaving its circumstances open to interpretation.
+
+## Artistic Direction
+
+The **Palimpsest** is the project’s central idea. Accumulation changes what can be seen. Later material can conceal part of an earlier layer, while exposed fragments allow traces from different periods to remain visible together.
+
+The two original reference images established a shared visual direction. Irregular organic formations meet geometric and architectural structures. Cellular patterns, branching traces and fine construction marks extend through layered pigment. Dense passages sit beside quieter regions where negative space gives the larger shapes room to read. The references guided the visual relationships and restrained, earthy palette; they are not used as source images or inputs during generation. Each composition is constructed procedurally from its seed.
+
+## How the System Works
+
+The production viewer calls `generateHierarchyArtwork(seed, { version: "final" })`. The code combines the seed with keys for operations such as formation placement, construction and motif selection. Each combination initializes a repeatable pseudo-random stream. The same resolved seed and generator settings reproduce the composition. **Randomize** uses the browser’s Web Crypto API to choose a new numeric seed before generation begins.
+
+- **Macro scale.** Seeded centres and directional influence fields establish the main formations. Thresholds and neighbourhood rules determine occupied areas, while local exposure pressure helps retain gaps and passages.
+- **Meso scale.** A preliminary weighted cellular network assigns regions to candidate sites using oriented distance scores. Its boundaries and junctions provide the basis for the structural network. Selected junctions in the preliminary network anchor construction axes. These axes modify parts of the formation boundaries and establish districts. The districts then influence which candidate sites can own regions in the final cellular network. Fine traces start at selected network nodes and can follow arcs or meet existing ridges.
+- **Micro scale.** A calculated moisture field influences four iterations of pigment exchange between neighbouring grid samples. Directional orientation and local district and region boundaries affect the exchange. The resulting deposits are combined with gathering, edge variation and translucent fringes to produce the final material layers. Repeated motifs, granules and fine marks respond to local conditions such as activity, exposure and proximity to traces.
+
+The system generates contours, paths and deposits in code and draws them with Canvas 2D. Its fixed palette, parametric motifs and spatial constraints give the seed set a shared visual language. The material rules approximate selected behaviours of accumulation, exchange and exposure.
+
+## The Process
+
+Conceptual work on the identity and the Palimpsest informed the visual and algorithmic research. Spatial studies explored how regions could be placed, divided and connected. Other studies investigated irregular boundaries, cellular networks and branching, then examined how pigment, geometric divisions and fine marks could interact within a composition.
+
+Comparing multiple seeds revealed that improvements to local structures did not always improve the composition as a whole. The development therefore evaluated both the behaviour of individual systems and the resulting overall formations. Field, growth and hybrid approaches offered different relationships between continuity, fragmentation and exposed space. Later competing-fronts tests demonstrated that boundaries could advance and retreat, while several results still read as block-like or fragmented at full scale.
+
+**Hierarchy Candidate — Final** was selected after comparing the original Hierarchy Candidate, its earlier refinement and the final pass. The selected version preserved the original’s broad composition, colour contrast and visible construction detail while carrying forward selective pigment transitions and branch-to-ridge connections. The Artwork Viewer developed through these reviews into a workspace where the complete composition stays visible alongside the inspection panel.
+
+## The Artwork
+
+[Open the live Artwork Viewer.](https://manasvij0606-glitch.github.io/the-one-that-remains/)
+
+The twelve named seeds form a review set for comparing the silhouette, density and internal structure of compositions produced by the same system. Select a name below to open its artwork.
+
+| Named seed | Numeric value | Named seed | Numeric value |
+| --- | ---: | --- | ---: |
+| [lintel](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100001) | 100001 | [jamb](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100007) | 100007 |
+| [threshold](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100002) | 100002 | [pier](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100008) | 100008 |
+| [alcove](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100003) | 100003 | [return](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100009) | 100009 |
+| [abutment](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100004) | 100004 | [bay](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100010) | 100010 |
+| [partition](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100005) | 100005 | [setback](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100011) | 100011 |
+| [sill](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100006) | 100006 | [recess](https://manasvij0606-glitch.github.io/the-one-that-remains/?seed=100012) | 100012 |
+
+## Run It
+
+Use Node.js 24 for local preview and a modern browser with JavaScript, Canvas 2D and Web Crypto. From the repository root, run:
 
 ```sh
 node serve.mjs
 ```
 
-Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). An alternate port can be supplied as the first argument. The preview server listens on localhost. No package installation or build is required.
+Open [the local Artwork Viewer](http://127.0.0.1:8080/). To use another port, supply it as the first argument, for example `node serve.mjs 8787`. No package installation or build step is required.
 
-The static entry point is `index.html`, which forwards the seed URL to `artwork-viewer.html`. Keep both pages and the entire `src/` directory together under the same web root. The production viewer calls `generateHierarchyArtwork(seed, { version: "final" })`.
+- **Choose and share a seed.** Select a named preset or enter a whole number from **0 to 999999** and choose **Load seed**. The numeric values in the table reproduce their corresponding presets. **Randomize** skips the current value and the twelve reserved preset values. Copy the URL to replay the composition. Legacy named URLs and earlier `wall-…` Randomize links still resolve.
+- **Inspect the composition.** The complete artwork stays on the left. The right panel offers 13 modes and **Full**, **2×** and **4×** scales. Click the complete artwork to set the inspection focus. The selected scale stays in place, and at Full the focus is retained for the next crop. On narrow screens, the panels stack with the full artwork first.
+- **Export a PNG.** Choose **Save full composition PNG**, **Save inspection PNG** or **Save both**. The controls render fresh **1500 × 1000 px** files. Inspection exports use the selected mode, scale and focus. The renderer accepts explicit dimensions for programmatic export, including **3000 × 2000 px**. Physical print dimensions and target PPI need to be specified and checked separately.
 
-## Seeds
+## Repository
 
-Enter a whole number from **0 to 999999**, or select one of the twelve named presets. Copy the URL to reproduce the artwork. For example, `?seed=100010` opens `bay`. Randomize chooses a different custom number and skips reserved preset numbers.
+[`index.html`](index.html) is the static entry point. It opens [`artwork-viewer.html`](artwork-viewer.html) with the URL’s query and fragment intact. `artwork-viewer.html` defines the interface and loads its styles and JavaScript. [`serve.mjs`](serve.mjs) serves the production files for local preview.
 
-| Name | Number | Name | Number |
-| --- | ---: | --- | ---: |
-| lintel | 100001 | jamb | 100007 |
-| threshold | 100002 | pier | 100008 |
-| alcove | 100003 | return | 100009 |
-| abutment | 100004 | bay | 100010 |
-| partition | 100005 | setback | 100011 |
-| sill | 100006 | recess | 100012 |
+The [`src/` directory](src/) contains the production modules and their shared helpers:
 
-Old named URLs resolve to the corresponding numeric preset. Links generated by the earlier Randomize control using `wall-…` keys still replay. Inspection settings stay with the viewer session.
+- [`hierarchy-artwork.js`](src/hierarchy-artwork.js) assembles the generated scene from formation, structural and material rules.
+- [`artwork-viewer-render.js`](src/artwork-viewer-render.js) draws the scene and inspection views with Canvas 2D and encodes PNGs.
+- [`artwork-viewer.js`](src/artwork-viewer.js) handles controls, inspection focus, URL updates and downloads. [`artwork-viewer-model.js`](src/artwork-viewer-model.js) connects the viewer to the generator and prepares inspection data.
+- [`seed-values.js`](src/seed-values.js) holds the named-to-numeric mapping, validates input and chooses random numeric seeds.
 
-## Inspect and export
+Earlier comparisons and experimental pages remain in the local research archive.
 
-The full artwork is on the left. Select an inspection mode and Full, 2× or 4× on the right. Click the complete artwork to set the inspection focus. On narrow screens, the panels stack with the full artwork first.
-
-Use **Save full composition PNG**, **Save inspection PNG** or **Save both**. The controls export **1500 × 1000** PNGs. The inspection file uses the current mode, scale and focus. The renderer also accepts explicit dimensions, with **3000 × 2000** supported for programmatic export. Both sizes preserve the artwork’s 3:2 aspect ratio.
-
-For a physical print, choose the intended width, height and PPI first. Multiplying each dimension in inches by the target PPI gives the required pixel dimensions. Check the resulting aspect ratio and test the output for that print setup.
-
-## Source
-
-The approved Hierarchy algorithm, viewer and seed mappings are carried over from the studio project. The modules with research names in `src/` contain only shared definitions required by production. Construction axes, cellular ridges, pigment exchange and repeated marks are generated from the seed.
+[Project identity](identity.md) · [Manifesto](manifesto.md) · [Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/)
