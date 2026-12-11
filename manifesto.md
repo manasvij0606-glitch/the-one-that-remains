@@ -11,3 +11,10 @@ I am shaped by people, but also by rain, sunlight, moisture, plants and time.
 I protect and separate. I preserve and conceal. I appear permanent, yet I continue to change.
 
 **I do not hold everything. I do not reveal everything. What remains is evidence, not answers.**
+
+
+
+
+**COMPUTATIONALLY YOURS**
+
+***THE ONE THAT REMAINS***
