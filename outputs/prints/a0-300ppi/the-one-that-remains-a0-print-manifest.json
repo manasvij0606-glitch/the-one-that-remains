@@ -1,0 +1,776 @@
+{
+  "project": "The One That Remains",
+  "generatedOn": "2026-12-11",
+  "artwork": {
+    "paper": "A0 landscape",
+    "paperMm": {
+      "width": 1189,
+      "height": 841
+    },
+    "areaMm": {
+      "width": 1189,
+      "height": 792.6666666666666
+    },
+    "topAndBottomPaperMarginsMm": 24.166666666666686,
+    "aspect": "3:2",
+    "minimumPpi": 300,
+    "effectivePpi": {
+      "horizontal": 300.057527333894,
+      "vertical": 300.05752733389403
+    }
+  },
+  "generationSettings": {
+    "sourceCommit": "af766186043da2e0bd5298a4fe83fe694c629d72",
+    "sourceTree": "4fa67b59b68c623bc634e49ab1a4a76653f4be4d",
+    "version": "final",
+    "generator": "generateHierarchyArtwork(seed.key, { version: 'final' })",
+    "renderCall": "encodePNG(loadArtwork(seed.value), {}, { width: 14046, height: 9364 })",
+    "renderer": "Original Canvas 2D full-composition renderer. Direct, single-canvas rasterization, one master at a time.",
+    "browserUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "seedResolution": "Each reserved numeric value resolves to its stored name as the generator key. Other numeric values use the decimal string.",
+    "fileProcessing": "PNG files are the intact browser encoder outputs."
+  },
+  "reliability": {
+    "pilotSeed": 269771,
+    "pilotTimingsMs": {
+      "scene": 1382,
+      "renderAndPng": 10246,
+      "decode": 1043,
+      "total": 14113
+    },
+    "pilotSha256": "454b52b08130e78831786920b25b0edb64bf1e69fd5e55818ca6b5dc6e2fef98",
+    "pilotAndBatchByteIdentical": false,
+    "canvasPixels": 131526744,
+    "canvasRgbaBackingBytes": 526106976,
+    "hostWebViewMemorySample": {
+      "sampleSeconds": 45,
+      "peakAggregateWorkingSetMiB": 1221,
+      "peakSingleProcessWorkingSetMiB": 629,
+      "scope": "All observed WebView2 processes, including unrelated surfaces. This is not an isolated peak-memory benchmark."
+    },
+    "verification": "All masters were decoded in the browser, then independently checked for PNG chunk CRCs, inflated scanline count and dimensions. The printed composition was reviewed as a contact sheet and two native-pixel crops per master."
+  },
+  "limitations": [
+    "Canvas size and memory limits vary by browser and device. This collection was rendered on the documented desktop browser.",
+    "The unchanged 180 × 120 formation and material grid determines the underlying local structures. Native rasterization preserves paths and marks at A0. Some segmented edges and broad pigment flats are visible at native pixels.",
+    "Only the artwork rectangle is in each PNG. Set artwork width to 1189 mm in the print layout and centre it vertically on the sheet. Physical paper and colour proofing remain unverified."
+  ],
+  "storage": {
+    "mastersBytes": 120816004,
+    "contactSheet": {
+      "path": "../../previews/the-one-that-remains-a0-contact-sheet.png",
+      "bytes": 987992,
+      "sha256": "1fc3a8aefabd90a31d263e9bbd9d5998fd9df76be4c81311161479c45e91f634"
+    }
+  },
+  "files": [
+    {
+      "filename": "the-one-that-remains-01-lintel.png",
+      "seed": {
+        "value": 100001,
+        "name": "lintel",
+        "key": "lintel"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10272565,
+      "sha256": "e8c7cdfa51e2b4e1969aebc3e9e2ee49606e3dbb6385317e554341dd68b73d88",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1155,
+        "renderAndPng": null,
+        "decode": 875,
+        "total": 3185
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Slate lower mass, open central passage and rust upper fragment. Repeated linework and pale insets remain distinct.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 4365,
+            "y": 5245
+          },
+          {
+            "x": 8579,
+            "y": 2231
+          }
+        ],
+        "sampledNonPaperArea": 0.3371,
+        "meanPreviewChannelDelta": 2.6884,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-02-threshold.png",
+      "seed": {
+        "value": 100002,
+        "name": "threshold",
+        "key": "threshold"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10082869,
+      "sha256": "ea3c45938b19d6b52735870d9d5f2bf90c6df1b2b5a7873aeef94ee1c15ed788",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1007,
+        "renderAndPng": null,
+        "decode": 896,
+        "total": 2563
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Left-weighted arc with a low extension. Fine lines and dots survive in the pale transitions.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 7174,
+            "y": 7255
+          },
+          {
+            "x": 2158,
+            "y": 1829
+          }
+        ],
+        "sampledNonPaperArea": 0.3505,
+        "meanPreviewChannelDelta": 2.5139,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-03-alcove.png",
+      "seed": {
+        "value": 100003,
+        "name": "alcove",
+        "key": "alcove"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10158177,
+      "sha256": "f81416af073c6948daffd430b0557aa3f657fffa03a8db668c5abe6c5cb98751",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1002,
+        "renderAndPng": null,
+        "decode": 906,
+        "total": 2604
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Right-weighted upper mass with a detached lower lobe. Slate and rust strata stay distinct.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 11789,
+            "y": 7858
+          },
+          {
+            "x": 6372,
+            "y": 1226
+          }
+        ],
+        "sampledNonPaperArea": 0.3936,
+        "meanPreviewChannelDelta": 2.6759,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-04-partition.png",
+      "seed": {
+        "value": 100005,
+        "name": "partition",
+        "key": "partition"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10383282,
+      "sha256": "7f2e46a8c8439d8d2d242c8b2e73307f0e8d863e6817b70e4e855cc7b3324ae7",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 760,
+        "renderAndPng": null,
+        "decode": 743,
+        "total": 2106
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Warm diagonal formations with an open split. Dark ridges and pale repeated motifs remain legible.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 5569,
+            "y": 1829
+          },
+          {
+            "x": 6572,
+            "y": 7657
+          }
+        ],
+        "sampledNonPaperArea": 0.3337,
+        "meanPreviewChannelDelta": 2.4804,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-05-sill.png",
+      "seed": {
+        "value": 100006,
+        "name": "sill",
+        "key": "sill"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 9981464,
+      "sha256": "f52c00c7be406ad19421fdb757d7139a4df601d905df48e4602d80814a252a04",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 778,
+        "renderAndPng": null,
+        "decode": 689,
+        "total": 2035
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Dense vertical olive-to-slate mass. Pale latticework and the small dots remain readable.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 7174,
+            "y": 2633
+          },
+          {
+            "x": 4766,
+            "y": 3839
+          }
+        ],
+        "sampledNonPaperArea": 0.4685,
+        "meanPreviewChannelDelta": 2.5563,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-06-jamb.png",
+      "seed": {
+        "value": 100007,
+        "name": "jamb",
+        "key": "jamb"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 9330411,
+      "sha256": "10e80eb2b0de5b33630e4f25ce04ce15b501d2b6f12e4a32b79aa32414b6efd5",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 710,
+        "renderAndPng": null,
+        "decode": 695,
+        "total": 1953
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Sweeping right arc with a low left fragment. Dense slate motifs contrast with broad exposed space.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 9381,
+            "y": 5848
+          },
+          {
+            "x": 2559,
+            "y": 5647
+          }
+        ],
+        "sampledNonPaperArea": 0.328,
+        "meanPreviewChannelDelta": 2.779,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-07-bay.png",
+      "seed": {
+        "value": 100010,
+        "name": "bay",
+        "key": "bay"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10106088,
+      "sha256": "83efa465e0afd26493cbac88d0c4b5126ae77d817ce9339b9b12dfb7e4da7321",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 771,
+        "renderAndPng": 7474,
+        "decode": 780,
+        "total": 9825
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Compact ochre formation around an open channel. Fine construction lines stay distinct in overlaps.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 4967,
+            "y": 2834
+          },
+          {
+            "x": 10585,
+            "y": 4442
+          }
+        ],
+        "sampledNonPaperArea": 0.4222,
+        "meanPreviewChannelDelta": 2.383,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-08-seed-734601.png",
+      "seed": {
+        "value": 734601,
+        "name": null,
+        "key": "734601"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 10897435,
+      "sha256": "2ed6a842f5893fde8679280eacef54ca8b3c73c27c2c6b26ed3f2e96adba7170",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1134,
+        "renderAndPng": 7671,
+        "decode": 972,
+        "total": 10487
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Split arrangement with a dominant upper-right formation. Repeating marks and branching traces survive around the edges.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 9983,
+            "y": 4442
+          },
+          {
+            "x": 2960,
+            "y": 3638
+          }
+        ],
+        "sampledNonPaperArea": 0.3989,
+        "meanPreviewChannelDelta": 2.7069,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-09-seed-881612.png",
+      "seed": {
+        "value": 881612,
+        "name": null,
+        "key": "881612"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 9015047,
+      "sha256": "3de44c120a1b59dcfcfd1ada340d6c935879d71930bc2e55c6e5a02cae5670d7",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1018,
+        "renderAndPng": 5957,
+        "decode": 1037,
+        "total": 8777
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Low slate formations separated by a pale channel. Fine networks and nested motifs remain legible.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 7575,
+            "y": 7255
+          },
+          {
+            "x": 5569,
+            "y": 8259
+          }
+        ],
+        "sampledNonPaperArea": 0.3278,
+        "meanPreviewChannelDelta": 2.4488,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-10-seed-912046.png",
+      "seed": {
+        "value": 912046,
+        "name": null,
+        "key": "912046"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 9584556,
+      "sha256": "44ee1f04df972e0239a010aeea79f56afcb5fd46222f24fb3fa8415ae027b2ca",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1172,
+        "renderAndPng": 6947,
+        "decode": 599,
+        "total": 9302
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Three widely spaced formations. Fine arcs and pale overlaps remain visible.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 2158,
+            "y": 3236
+          },
+          {
+            "x": 1355,
+            "y": 5647
+          }
+        ],
+        "sampledNonPaperArea": 0.3262,
+        "meanPreviewChannelDelta": 2.233,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-11-seed-269771.png",
+      "seed": {
+        "value": 269771,
+        "name": null,
+        "key": "269771"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 11061479,
+      "sha256": "d2732e89cebb9d1610850362e5e997b485298c41c51e6132c27bae684d5f58dc",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1263,
+        "renderAndPng": 7223,
+        "decode": 1113,
+        "total": 10346
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Broad, dense interconnected mass with exposed internal pockets. Pale contours remain distinct.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 11789,
+            "y": 4442
+          },
+          {
+            "x": 8980,
+            "y": 3638
+          }
+        ],
+        "sampledNonPaperArea": 0.5173,
+        "meanPreviewChannelDelta": 2.7538,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    },
+    {
+      "filename": "the-one-that-remains-12-seed-795083.png",
+      "seed": {
+        "value": 795083,
+        "name": null,
+        "key": "795083"
+      },
+      "pixels": {
+        "width": 14046,
+        "height": 9364
+      },
+      "effectivePpi": {
+        "horizontal": 300.057527333894,
+        "vertical": 300.05752733389403
+      },
+      "bytes": 9942631,
+      "sha256": "c5944f50795bd8838e21cc6380259669f6959797a4b39947913a5bf5adfc86a4",
+      "format": {
+        "width": 14046,
+        "height": 9364,
+        "bitDepth": 8,
+        "colourType": 6,
+        "interlaced": false,
+        "embeddedDensity": null,
+        "embeddedIccProfile": false
+      },
+      "generationSettings": "Use the shared generation settings below.",
+      "renderTimingsMs": {
+        "scene": 1194,
+        "renderAndPng": 6780,
+        "decode": 948,
+        "total": 9677
+      },
+      "inspection": {
+        "result": "pass",
+        "composition": "Low horizontal olive and ochre band beneath broad exposed space. The repeat and branch networks remain legible.",
+        "fullFrameAndNativePixelCrops": true,
+        "cropOrigins": [
+          {
+            "x": 6572,
+            "y": 6250
+          },
+          {
+            "x": 4766,
+            "y": 4642
+          }
+        ],
+        "sampledNonPaperArea": 0.4461,
+        "meanPreviewChannelDelta": 2.6271,
+        "layers": [
+          "formations",
+          "geometry",
+          "cellular",
+          "repeat",
+          "grain",
+          "construction"
+        ]
+      }
+    }
+  ]
+}
