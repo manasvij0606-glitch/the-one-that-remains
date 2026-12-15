@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formation behaviour and multiscale structure | The One That Remains</title>
+  <style>
+    body { margin: 2rem auto; padding: 0 1rem; max-width: 110rem; font: 1rem/1.4 system-ui, sans-serif; color: #393629; background: #faf7f0; }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; margin-block: .5em .2em; }
+    a { color: #63402c; }
+    [aria-current="page"] { font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-block: 1rem; }
+    section { break-inside: avoid; margin-bottom: 1rem; }
+    .plates { display: grid; grid-template-columns: repeat(var(--columns, 3), minmax(0, 1fr)); gap: .45rem; }
+    figure { min-width: 0; margin: 0; }
+    figcaption { font-size: .79rem; margin-block: .2rem; }
+    canvas { width: 100%; height: auto; display: block; background: #f2e9d6; }
+    figure:last-child figcaption { font-weight: 700; }
+    @media (max-width: 700px) { .plates { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <h1>Formation behaviour and multiscale structure</h1>
+  <p>The One That Remains · Twelve seeds · Four versions · Common palette and renderer</p>
+  <nav id="scales" aria-label="Comparison sheets"></nav>
+  <main id="report" aria-busy="true"></main>
+  <script type="module" src="src/formation-development-pass-review.js"></script>
+</body>
+</html>

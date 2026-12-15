@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 06 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-03.css">
+  <link rel="stylesheet" href="./src/composition-06.css">
+  <script type="module" src="./src/composition-06.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="project">The One That Remains</p><h1>Composition 06</h1><p>Integrated Generative Composition</p></div>
+      <nav aria-label="Previous experiment"><a href="./composition-05.html">Composition 05</a></nav>
+    </header>
+    <section aria-labelledby="inspect-title">
+      <div class="section-heading">
+        <h2 id="inspect-title">Compare a composition</h2>
+        <form id="seed-form"><label for="seed">Seed</label><input id="seed" maxlength="120" required spellcheck="false"><button type="submit">Inspect</button></form>
+      </div>
+      <div class="controls">
+        <label>Starting partition <select id="approach"></select></label>
+        <label>Boundary <select id="boundary"><option value="sdfWarp">05 · SDF warp</option><option value="warp">03 · Direct warp</option></select></label>
+        <label>Configuration <select id="version"></select></label>
+        <label>Left panel <select id="compare"><option value="matched">Matched control</option><option value="macro">Macro only</option><option value="warp">Other boundary</option></select></label>
+        <label>View <select id="view"><option value="full">Full composition</option><option value="overlay">Structural overlay</option><option value="density">Density and quiet space</option><option value="guides">Branch–geometry contacts</option><option value="cells">Cellular activity</option><option value="crossings">Neighbour connections</option></select></label>
+        <label>Scale <select id="zoom"><option value="1">Full</option><option value="2">2×</option><option value="4">4×</option></select></label>
+      </div>
+      <p id="progress" class="note" role="status"></p>
+      <p id="explanation" class="note"></p>
+      <div class="pair">
+        <figure><figcaption id="left-label"></figcaption><canvas id="left" width="900" height="600" role="img" aria-labelledby="left-label"></canvas></figure>
+        <figure><figcaption id="right-label"></figcaption><canvas id="right" width="900" height="600" role="img" aria-labelledby="right-label"></canvas></figure>
+      </div>
+      <p id="note" class="note"></p>
+      <p id="readout" class="note readout"></p>
+    </section>
+    <section aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div><h2 id="sheet-title">12-seed contact sheet</h2><p>Every column shows a configuration under the selected partition and boundary. Select a study to inspect its control.</p></div>
+      </div>
+      <div id="sheet" tabindex="0" role="region" aria-label="Integrated comparisons for twelve seeds" aria-busy="true"></div>
+    </section>
+    <section aria-labelledby="stats-title">
+      <div class="section-heading">
+        <div><h2 id="stats-title">Measurements</h2><p>Quiet and dense neighbourhoods contain at most 2.5% or at least 20% marked occupied cells, respectively.</p></div>
+        <label>Rows <select id="scope"><option value="seed">Configurations for selected seed</option><option value="fixed">Fixed seeds for selected configuration</option></select></label>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Integrated structural measurements">
+        <table>
+          <caption>Marks and connected sets are sampled on the meso grid. Components smaller than three cells are excluded. Contacts count branch endpoints snapped to geometry before feedback. Path crossings count observed changes of formation along the final paths.</caption>
+          <thead><tr><th scope="col">Study</th><th scope="col">Occupied / open</th><th scope="col">Marked¹</th><th scope="col">Quiet / dense</th><th scope="col">Paths / connected sets</th><th scope="col">Guide contacts</th><th scope="col">Crossings</th><th scope="col">Cell domains / components</th><th scope="col">Bent / stopped by cells</th></tr></thead>
+          <tbody id="stats"></tbody>
+        </table>
+      </div>
+      <p class="note">¹ Share of occupied grid cells touched by a path or a contour.</p>
+    </section>
+    <section aria-labelledby="methods-title">
+      <div class="section-heading"><h2 id="methods-title">Methods and controls</h2></div>
+      <div id="methods" class="methods"></div>
+      <details><summary>Fixed parameters</summary><p class="note">The meso grid is 150 × 100. Distances in the configuration are in grid cells. The seed, partition and warp reproduce this version.</p><pre id="settings"></pre></details>
+    </section>
+  </main>
+</body>
+</html>

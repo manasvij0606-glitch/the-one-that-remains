@@ -1,0 +1,14 @@
+.wide-sheet { overflow-x: auto; }
+.boundary-row { display: grid; min-width: 800px; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.45rem; padding: 0.65rem 0; border-top: 1px solid #c8c5b9; }
+.boundary-row h3 { grid-column: 1 / -1; margin: 0; font: 700 0.8rem monospace; }
+.boundary-row .tile span { min-height: 2.4em; }
+.boundary-row .tile[disabled] { cursor: default; }
+.methods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem 1.4rem; }
+.methods article { padding-top: 0.55rem; border-top: 1px solid #c8c5b9; }
+.methods h3 { margin: 0 0 0.25rem; font-size: 0.92rem; }
+.methods p { font-size: 0.86rem; color: #41443a; }
+details { margin-top: 1.25rem; }
+summary { cursor: pointer; font-weight: 600; }
+pre { background: #eae8de; padding: 0.75rem; overflow: auto; }
+#control { border: 1px solid #bdbbad; }
+@media (max-width: 600px) { .methods { grid-template-columns: 1fr; } }

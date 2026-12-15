@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 04 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-03.css">
+  <link rel="stylesheet" href="./src/composition-04.css">
+  <script type="module" src="./src/composition-04.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <p class="project">The One That Remains</p>
+        <h1>Composition 04</h1>
+        <p>Multiscale Boundary Formation</p>
+      </div>
+      <nav aria-label="Previous experiments"><a href="./composition-03.html">Composition 03</a></nav>
+    </header>
+    <section aria-labelledby="inspect-title">
+      <div class="section-heading">
+        <h2 id="inspect-title">Inspect a boundary</h2>
+        <form id="seed-form">
+          <label for="seed">Seed</label>
+          <input id="seed" maxlength="120" required spellcheck="false">
+          <button type="submit">Inspect</button>
+        </form>
+      </div>
+      <div class="controls">
+        <label>Starting partition <select id="approach"></select></label>
+        <label>Test <select id="test"></select></label>
+        <label>View <select id="view">
+          <option value="forms">Formations</option>
+          <option value="lines">Boundaries only</option>
+          <option value="overlay">Original + transformed outlines</option>
+          <option value="field">Displacement field</option>
+          <option value="protect">Protected sections</option>
+        </select></label>
+      </div>
+      <p id="progress" class="note" role="status"></p>
+      <p id="view-note" class="note"></p>
+      <div class="pair">
+        <figure><figcaption>Control · Composition 03 merged formations</figcaption><canvas id="control" width="900" height="600" role="img" aria-label="Control"></canvas></figure>
+        <figure><figcaption id="result-label"></figcaption><canvas id="result" width="900" height="600" role="img" aria-labelledby="result-label"></canvas></figure>
+      </div>
+      <p id="summary" class="note readout"></p>
+    </section>
+    <section aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div><h2 id="sheet-title">12-seed contact sheet</h2><p>Select any study to inspect it. The starting-partition selector applies to the whole sheet.</p></div>
+      </div>
+      <div id="sheet" class="wide-sheet" tabindex="0" role="region" aria-label="Twelve rows of six boundary tests" aria-busy="true"></div>
+    </section>
+    <section aria-labelledby="stats-title">
+      <div class="section-heading">
+        <div><h2 id="stats-title">Measurements</h2><p>Geometry is sampled on a 240 × 160 grid. Turn variation is RMS angle at a 0.04-height contour step.</p></div>
+        <label>Rows <select id="scope"><option value="seed">Tests for selected seed</option><option value="fixed">Fixed seeds for selected test</option></select></label>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Boundary and topology measurements">
+        <table>
+          <caption>Changed area gives added / removed canvas fractions. Components share sides and openings have no side or corner path to the frame. Candidate conflicts are measured before single-label arbitration. Fold estimates detect a nonpositive Jacobian of the sampled coordinate map.</caption>
+          <thead><tr><th scope="col">Study</th><th scope="col">Occupied</th><th scope="col">Changed<br>Added / removed</th>
+            <th scope="col">Outline length<br>Wall heights</th><th scope="col">RMS turn</th><th scope="col">Connected<br>Total / tiny</th>
+            <th scope="col">Enclosed<br>Count / area</th><th scope="col">Frame-open</th><th scope="col">Lost<br>Groups / small parts¹</th>
+            <th scope="col">Shared contacts<br>Lost / gained</th><th scope="col">Candidates<br>Overlap / gap</th>
+            <th scope="col">Fold estimate</th><th scope="col">Protected change</th></tr></thead>
+          <tbody id="stats"></tbody>
+        </table>
+      </div>
+      <p class="note">¹ Small parts occupy at most 0.3% of the canvas. A part is flagged if its source label disappears within two grid cells of its original footprint. This can also flag displacement. Tiny parts occupy at most 0.1%.</p>
+    </section>
+    <section aria-labelledby="methods-title">
+      <div class="section-heading"><h2 id="methods-title">Methods and parameters</h2></div>
+      <div id="methods" class="methods"></div>
+      <details>
+        <summary>Reproducible configuration</summary>
+        <p class="note">Frequencies are per wall height. Amplitudes and mask distances are fractions of wall height. The seed and starting partition reproduce the result for this version.</p>
+        <pre id="config"></pre>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

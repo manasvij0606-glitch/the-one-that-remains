@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scene and Domain Contracts · The One That Remains</title>
+  <link rel="stylesheet" href="./src/prototype.css">
+  <script type="module" src="./src/engine-view.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="eyebrow">THE ONE THAT REMAINS</p><h1>Scene and Domain Contracts</h1></div>
+      <a href="./integrated-prototype.html">Integrated Prototype ↗</a>
+    </header>
+    <section aria-labelledby="inspect">
+      <div class="section-heading"><h2 id="inspect">Inspect a seed</h2><p id="status" role="status"></p></div>
+      <div class="controls">
+        <form id="seed-form">
+          <label for="seed">Seed</label>
+          <div class="seed-control"><input id="seed" maxlength="120" required spellcheck="false"><button type="submit">Inspect</button></div>
+        </form>
+        <label>Compare<select id="compare">
+          <option value="relationships">Relationships</option>
+          <option value="isolate">Isolate a domain</option>
+          <option value="cover">Lift cover</option>
+          <option value="edit">Change repeat spacing</option>
+          <option value="ridge">Weighted ridge control</option>
+        </select></label>
+        <label>Domain<select id="domain" disabled></select></label>
+        <label>Detail scale<select id="zoom"><option value="1">Full</option><option value="2">2× crop</option><option value="4">4× crop</option></select></label>
+      </div>
+      <div class="pair">
+        <figure><figcaption id="left-label">Full composition</figcaption><canvas id="left" width="1050" height="700" role="img" aria-labelledby="left-label"></canvas></figure>
+        <figure><figcaption id="right-label">Relationships</figcaption><canvas id="right" width="1050" height="700" role="img" aria-labelledby="right-label"></canvas></figure>
+      </div>
+      <p id="legend" class="subtle"></p>
+      <div id="metrics" class="metrics" aria-live="polite"></div>
+      <details id="operations"><summary>Domain records and relationships</summary><div id="decisions"></div></details>
+    </section>
+    <section aria-labelledby="sheet-title" class="sheet-section">
+      <div class="section-heading"><h2 id="sheet-title">Twelve-seed contact sheet</h2></div>
+      <div id="sheet" class="sheet"></div>
+    </section>
+  </main>
+</body>
+</html>

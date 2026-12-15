@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 03 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-03.css">
+  <script type="module" src="./src/composition-03.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <p class="project">The One That Remains</p>
+        <h1>Composition 03</h1>
+        <p>Formations, Boundaries and Topology</p>
+      </div>
+      <nav aria-label="Previous experiments">
+        <a href="./layer-01-preview.html">Layer 01</a>
+        <a href="./composition-01.html">Composition 01</a>
+        <a href="./composition-02.html">Composition 02</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="inspect-title">
+      <div class="section-heading">
+        <h2 id="inspect-title">Compare an operation</h2>
+        <form id="seed-form">
+          <label for="seed">Seed</label>
+          <input id="seed" maxlength="120" required autocomplete="off" spellcheck="false">
+          <button type="submit">Inspect</button>
+        </form>
+      </div>
+      <div class="controls">
+        <label>Operation <select id="operation"></select></label>
+        <label>Spatial approach <select id="method"></select></label>
+        <label>View <select id="view">
+          <option value="forms">Formations</option>
+          <option value="edges">Boundary provenance</option>
+          <option value="topology">Negative spaces</option>
+          <option value="change">Changed area</option>
+        </select></label>
+      </div>
+      <p id="operation-note" class="note"></p>
+      <p id="view-note" class="note"></p>
+      <div class="pair">
+        <figure><figcaption id="baseline-label"></figcaption><canvas id="baseline" width="900" height="600" role="img" aria-labelledby="baseline-label"></canvas></figure>
+        <figure><figcaption id="result-label"></figcaption><canvas id="result" width="900" height="600" role="img" aria-labelledby="result-label"></canvas></figure>
+      </div>
+      <p id="summary" class="note readout" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div><h2 id="sheet-title">12-seed contact sheet</h2><p>Each pair shows that operation’s control and result. Select a pair to inspect it.</p></div>
+      </div>
+      <div id="sheet" class="sheet" tabindex="0" role="region" aria-label="Twelve seeds across three starting partitions" aria-busy="true"></div>
+    </section>
+
+    <section aria-labelledby="stats-title">
+      <div class="section-heading">
+        <div><h2 id="stats-title">Measurements</h2><p>Areas are fractions of the canvas. Connectivity uses shared sides for occupied cells and sides or corners for empty cells.</p></div>
+        <label>Compare <select id="stats-scope">
+          <option value="operations">Operations for selected seed and approach</option>
+          <option value="seeds">Fixed seeds for selected operation</option>
+        </select></label>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Formation and topology measurements">
+        <table>
+          <caption>Groups are labelled regions or merged formations; connected parts count the occupied silhouette. Boundary length follows grid edges. χ = connected parts − enclosed openings.</caption>
+          <thead><tr><th scope="col">Study</th><th scope="col">Groups</th><th scope="col">Group area<br>Min / median / max</th>
+          <th scope="col">Occupied area</th><th scope="col">Connected parts</th><th scope="col">Frame-open<br>Count / area</th>
+          <th scope="col">Enclosed<br>Count / area</th><th scope="col">χ</th><th scope="col">Boundary<br>Length / ratio</th><th scope="col">Retained edge length</th></tr></thead>
+          <tbody id="measurements"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

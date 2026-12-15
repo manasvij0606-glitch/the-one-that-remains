@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 05 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-03.css">
+  <link rel="stylesheet" href="./src/composition-05.css">
+  <script type="module" src="./src/composition-05.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="project">The One That Remains</p><h1>Composition 05</h1><p>Internal Structures &amp; Meso-scale Relationships</p></div>
+      <nav aria-label="Previous experiment"><a href="./composition-04.html">Composition 04</a></nav>
+    </header>
+    <section aria-labelledby="inspect-title">
+      <div class="section-heading">
+        <h2 id="inspect-title">Inspect a comparison</h2>
+        <form id="seed-form"><label for="seed">Seed</label><input id="seed" maxlength="120" required spellcheck="false"><button type="submit">Inspect</button></form>
+      </div>
+      <div class="controls">
+        <label>Starting partition <select id="approach"></select></label>
+        <label>Boundary <select id="boundary"><option value="sdfWarp">Test 05 · SDF warp</option><option value="warp">Test 03 · Direct warp</option></select></label>
+        <label>Comparison <select id="comparison"></select></label>
+        <label>View <select id="view"><option value="composition">Composition</option><option value="space">Space and density</option><option value="direction">Direction and crossings</option><option value="origins">Origins and guides</option><option value="reaction">Reaction field</option></select></label>
+        <label>Scale <select id="zoom"><option value="1">Full</option><option value="2">2×</option><option value="4">4×</option></select></label>
+      </div>
+      <p id="progress" class="note" role="status"></p>
+      <p id="explanation" class="note"></p>
+      <div class="pair">
+        <figure><figcaption id="left-label"></figcaption><canvas id="left" width="900" height="600" role="img" aria-labelledby="left-label"></canvas></figure>
+        <figure><figcaption id="right-label"></figcaption><canvas id="right" width="900" height="600" role="img" aria-labelledby="right-label"></canvas></figure>
+      </div>
+      <p id="note" class="note"></p>
+      <p id="readout" class="note readout"></p>
+    </section>
+    <section aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div><h2 id="sheet-title">12-seed contact sheet</h2><p>All studies use the selected partition and boundary. Select a tile to inspect its paired control.</p></div>
+        <label>Columns <select id="sheet-scope"><option value="core">Families and combinations</option><option value="all">All methods</option></select></label>
+      </div>
+      <div id="sheet" tabindex="0" role="region" aria-label="Structural results across twelve seeds" aria-busy="true"></div>
+    </section>
+    <section aria-labelledby="stats-title">
+      <div class="section-heading">
+        <div><h2 id="stats-title">Measurements</h2><p>Marked area is sampled on the meso grid. Quiet and dense refer to occupied neighbourhoods with at most 2% or at least 20% of their cells touched by structures.</p></div>
+        <label>Rows <select id="stats-scope"><option value="seed">Comparisons for the selected seed</option><option value="fixed">12 seeds for the selected comparison</option></select></label>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Structural metrics">
+        <table>
+          <caption>Forks are growth events. Joins reach an existing path. Crossings use a shared-edge passage. A guided stop ends within one meso cell of construction. Cellular segments are sampled contour edges.</caption>
+          <thead><tr><th scope="col">Study</th><th scope="col">Occupied</th><th scope="col">Marked area¹</th><th scope="col">Formations touched</th><th scope="col">Quiet / dense</th><th scope="col">Near boundary²</th><th scope="col">Forks / joins</th><th scope="col">Crossings</th><th scope="col">Guided stops</th><th scope="col">Cellular segments</th><th scope="col">Seeded near guide</th></tr></thead>
+          <tbody id="stats"></tbody>
+        </table>
+      </div>
+      <p class="note">¹ Share of occupied grid cells. ² Share of marked cells within three meso cells of a formation edge.</p>
+    </section>
+    <section aria-labelledby="methods-title">
+      <div class="section-heading"><h2 id="methods-title">Methods and parameters</h2></div>
+      <div id="methods" class="methods"></div>
+      <details><summary>Fixed settings</summary><p class="note">The meso grid is 150 × 100. Grid spacing is one hundredth of the canvas height. The seed, partition and boundary reproduce this version.</p><pre id="settings"></pre></details>
+    </section>
+  </main>
+</body>
+</html>

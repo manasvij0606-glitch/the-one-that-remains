@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 02 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-02.css">
+  <script type="module" src="./src/composition-02.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <p class="project">The One That Remains</p>
+        <h1>Composition 02</h1>
+        <p class="subtitle">Spatial Organisation</p>
+      </div>
+      <nav aria-label="Previous experiments"><a href="./layer-01-preview.html">Layer 01</a><a href="./composition-01.html">Composition 01</a></nav>
+    </header>
+
+    <section aria-labelledby="inspect-heading" id="inspect">
+      <div class="section-heading">
+        <div>
+          <h2 id="inspect-heading">Inspect a seed</h2>
+          <p>Every occupied view uses the same quiet-field threshold of 0.52.</p>
+        </div>
+        <form id="seed-form">
+          <label for="seed">Seed</label>
+          <input id="seed" value="lintel" maxlength="120" required spellcheck="false" autocomplete="off">
+          <button type="submit">Compare</button>
+        </form>
+      </div>
+      <div class="controls" role="group" aria-label="Detailed comparison">
+        <button type="button" data-view="regions" aria-pressed="true">Partitions</button>
+        <button type="button" data-view="geometry" aria-pressed="false">Generation</button>
+        <button type="button" data-view="quiet" aria-pressed="false">Quiet field</button>
+        <button type="button" data-view="connections" aria-pressed="false">Connections</button>
+      </div>
+      <p id="view-note" class="note"></p>
+      <div class="inspect-panels" id="panels"></div>
+      <p id="seed-stats" class="note" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="sheet-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="sheet-heading">12-seed contact sheet</h2>
+          <p>Every pair shows the raw partition on the left and occupied regions on the right.</p>
+        </div>
+      </div>
+      <div id="sheet" class="sheet" tabindex="0" role="region" aria-label="Three methods across all 12 seeds" aria-busy="true"></div>
+    </section>
+
+    <section aria-labelledby="measurements-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="measurements-heading">Structural measurements</h2>
+          <p>Area is measured against the full canvas. Regions are adjacent when they share a nonzero edge.</p>
+        </div>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Measurements by seed and method">
+        <table>
+          <caption>Component counts use shared edges. Largest occupied and open areas refer to connected components.</caption>
+          <thead><tr>
+            <th scope="col">Seed</th><th scope="col">Method</th><th scope="col">Raw → occupied</th>
+            <th scope="col">Region areas<br>Min / median / max</th><th scope="col">Raw neighbours<br>Degree × count</th>
+            <th scope="col">Occupied</th><th scope="col">Occupied parts<br>Count / largest</th>
+            <th scope="col">Open area</th><th scope="col">Open parts<br>Frame / enclosed</th><th scope="col">Largest open</th>
+          </tr></thead>
+          <tbody id="measurements"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="quiet-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="quiet-heading">Cell size and the quiet field</h2>
+          <p>Each region averages the same field over its own footprint. Near threshold means within 0.04 of 0.52.</p>
+        </div>
+        <label class="filter">Seeds <select id="band-scope"><option value="all">All 12 seeds</option><option value="selected">Selected seed</option></select></label>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Quiet-field results by region size">
+        <table>
+          <caption id="band-caption">Results pooled across the 12 fixed seeds. Each proportion is a share of cells, irrespective of their area.</caption>
+          <thead><tr>
+            <th scope="col">Method</th><th scope="col">Cell area</th><th scope="col">Cells</th><th scope="col">Occupied</th>
+            <th scope="col">Mean quiet score</th><th scope="col">Quiet score range width</th><th scope="col">Near threshold</th>
+          </tr></thead>
+          <tbody id="bands"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

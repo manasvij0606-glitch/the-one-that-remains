@@ -1,0 +1,17 @@
+.comparison-pair { display: grid; grid-template-columns: 1.32fr 1fr; gap: 15px; align-items: start; }
+.comparison-pair canvas { border: 1px solid var(--rule); }
+#art { cursor: crosshair; }
+.controls { align-items: end; }
+#download { margin-left: auto; font-size: 0.78rem; }
+.comparison-sheet { margin-top: 27px; }
+.comparison-sheet h3 { margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: 1.45rem; }
+.comparison-sheet .sheet { grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 9px; }
+.comparison-sheet p { margin: 6px 0; }
+@media (max-width: 950px) {
+  .comparison-sheet .sheet { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #download { margin-left: 0; }
+}
+@media (max-width: 600px) {
+  .comparison-pair { grid-template-columns: 1fr; }
+  .comparison-sheet .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

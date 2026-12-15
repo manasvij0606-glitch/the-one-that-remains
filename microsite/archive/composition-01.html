@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition 01 · The One That Remains</title>
+  <link rel="stylesheet" href="./src/composition-01.css">
+  <script type="module" src="./src/composition-01.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <p class="project">The One That Remains</p>
+        <h1>Composition 01</h1>
+      </div>
+      <a href="./layer-01-preview.html">Layer 01 experiment ↗</a>
+    </header>
+
+    <section aria-labelledby="inspect-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="inspect-title">Propagation study</h2>
+          <p>The same sources and travel budgets in both views. Only the cost of crossing a span changes.</p>
+        </div>
+        <form id="seed-form">
+          <label for="seed">Seed</label>
+          <input id="seed" type="text" value="lintel" maxlength="120" required spellcheck="false">
+          <button type="submit">Compare</button>
+        </form>
+      </div>
+      <div class="tools">
+        <div role="group" aria-label="Diagnostic view" class="modes">
+          <button type="button" data-mode="composition" aria-pressed="true">Regions</button>
+          <button type="button" data-mode="inputs" aria-pressed="false">Inputs</button>
+          <button type="button" data-mode="travel" aria-pressed="false">Travel costs</button>
+          <button type="button" data-mode="changes" aria-pressed="false">Changes</button>
+        </div>
+        <label id="overlay-control"><input id="overlay" type="checkbox"> Show construction</label>
+        <label id="source-control" hidden>Source <select id="source"></select></label>
+      </div>
+      <p id="view-note" class="note"></p>
+      <div id="comparison" class="comparison">
+        <figure>
+          <figcaption id="left-label"></figcaption>
+          <canvas id="left" width="840" height="560" role="img" aria-labelledby="left-label"></canvas>
+        </figure>
+        <figure>
+          <figcaption id="right-label"></figcaption>
+          <canvas id="right" width="840" height="560" role="img" aria-labelledby="right-label"></canvas>
+        </figure>
+      </div>
+      <div id="probe-control" class="probe" hidden>
+        <span>Probe destination</span>
+        <button type="button" data-step="-1,0" aria-label="Move probe left">←</button>
+        <button type="button" data-step="0,-1" aria-label="Move probe up">↑</button>
+        <button type="button" data-step="0,1" aria-label="Move probe down">↓</button>
+        <button type="button" data-step="1,0" aria-label="Move probe right">→</button>
+        <output id="probe-status" aria-live="polite"></output>
+      </div>
+      <p id="seed-summary" class="summary" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="sheet-title">12-seed contact sheet</h2>
+          <p>Resistance off on the left, on on the right. Select a pair to inspect it.</p>
+        </div>
+      </div>
+      <div id="sheet" class="sheet" aria-busy="true"></div>
+    </section>
+
+    <section aria-labelledby="results-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="results-title">Measured differences</h2>
+          <p>Areas are percentages of the canvas. Components share a grid edge. Openings are pockets disconnected from the canvas edge, even diagonally.</p>
+        </div>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Measurements for all 12 seed pairs">
+        <table>
+          <caption>Off → on. Changed boundary is the share of union outline edges present in only one version.</caption>
+          <thead>
+            <tr><th scope="col">Seed</th><th scope="col">Construction</th><th scope="col">Occupied</th><th scope="col">Overlap</th><th scope="col">Components</th><th scope="col">Openings</th><th scope="col">Opening area</th><th scope="col">Changed boundary</th></tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

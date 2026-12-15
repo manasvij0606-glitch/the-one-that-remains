@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Competing Fronts · The One That Remains</title>
+  <style>
+    body { margin: 2rem auto; padding: 0 1rem; max-width: 105rem; font: 1rem/1.45 system-ui, sans-serif; color: #393629; background: #faf7f0; }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; margin-block: .6em .2em; }
+    p { max-width: 80ch; }
+    a { color: #63402c; }
+    [aria-current="page"] { font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-block: .8rem; }
+    .plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
+    figure { min-width: 0; margin: 0; }
+    figcaption, table { font-size: .85rem; }
+    canvas { width: 100%; height: auto; display: block; background: #f2e9d6; }
+    table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { border-bottom: 1px solid #d9cebb; padding: .18rem .5rem; text-align: left; }
+    section { margin-block: 1.25rem; }
+    details { margin: .7rem 0; }
+    pre { overflow: auto; white-space: pre-wrap; }
+    @media (max-width: 640px) { .plates { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Competing Fronts</h1>
+    <p>The One That Remains · Six-seed macro validation</p>
+    <nav id="seeds" aria-label="Seeds"></nav>
+    <nav id="views" aria-label="Comparison views"></nav>
+  </header>
+  <main id="results" aria-busy="true">
+    <p id="status" role="status">Generating the comparison…</p>
+  </main>
+  <script type="module" src="src/competing-fronts-review.js"></script>
+</body>
+</html>

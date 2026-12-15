@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integrated Prototype · The One That Remains</title>
+  <link rel="stylesheet" href="./src/prototype.css">
+  <script type="module" src="./src/prototype-view.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="eyebrow">THE ONE THAT REMAINS</p><h1>Integrated Prototype</h1></div>
+      <a href="./composition-06.html">Composition 06 ↗</a>
+    </header>
+    <section aria-labelledby="inspect">
+      <div class="section-heading"><h2 id="inspect">Inspect a seed</h2><p id="status" role="status"></p></div>
+      <div class="controls">
+        <form id="seed-form"><label for="seed">Seed</label><div class="seed-control"><input id="seed" maxlength="120" required spellcheck="false" list="seeds"><datalist id="seeds"></datalist><button type="submit">Inspect</button></div></form>
+        <label>Compare<select id="compare">
+          <option value="ridge">Sequential / weighted ridges</option>
+          <option value="phase">Shared phase / patch-local phase</option>
+          <option value="cover">Cover in place / lifted</option>
+          <option value="guides">Active / visual-only construction</option>
+          <option value="placement">Attachments / independent placement</option>
+        </select></label>
+        <label>View<select id="view">
+          <option value="art">Full composition</option>
+          <option value="lineage">Patch operations and lineage</option>
+          <option value="faces">Cellular faces and junctions</option>
+          <option value="domains">Pattern domains and crossings</option>
+          <option value="occupancy">Occupancy</option>
+          <option value="overlap">Overlap depth</option>
+          <option value="clearance">Clearance</option>
+          <option value="capacity">Detail capacity</option>
+        </select></label>
+        <label>Detail scale<select id="zoom"><option value="1">Full</option><option value="2">2× crop</option><option value="4">4× crop</option></select></label>
+      </div>
+      <div class="pair">
+        <figure><figcaption id="left-label">Sequential growth</figcaption><canvas id="left" width="1050" height="700" role="img" aria-labelledby="left-label"></canvas></figure>
+        <figure><figcaption id="right-label">Weighted ridges</figcaption><canvas id="right" width="1050" height="700" role="img" aria-labelledby="right-label"></canvas></figure>
+      </div>
+      <p id="legend" class="subtle"></p>
+      <div id="metrics" class="metrics"></div>
+      <details id="operations"><summary>Patch decisions and stopping conditions</summary><div id="decisions"></div></details>
+    </section>
+    <section aria-labelledby="sheet-title" class="sheet-section">
+      <div class="section-heading"><h2 id="sheet-title">Twelve-seed contact sheet</h2>
+        <label>Network<select id="sheet-method"><option value="sequential">Sequential growth</option><option value="ridge">Weighted ridges</option></select></label>
+      </div>
+      <div id="sheet" class="sheet"></div>
+    </section>
+  </main>
+</body>
+</html>

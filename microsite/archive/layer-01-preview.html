@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The One That Remains</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <main id="artwork">
+      <header class="masthead">
+        <p class="eyebrow">Layer 01 / Spatial organisation</p>
+        <h1>The One That Remains</h1>
+      </header>
+
+      <section class="studio" aria-label="Seeded wall preview">
+        <div class="preview">
+          <div class="preview-bar">
+            <div class="views" role="group" aria-label="Preview view">
+              <button type="button" data-view="composition" aria-pressed="true">Composition</button>
+              <button type="button" data-view="diagnostics" aria-pressed="false">Diagnostics</button>
+            </div>
+            <span id="current-seed" class="seed-label"></span>
+          </div>
+          <canvas id="wall" role="img" aria-label="Generated wall composition"></canvas>
+        </div>
+        <aside class="controls" aria-label="Wall controls">
+          <form id="seed-form">
+            <label for="seed">Seed</label>
+            <div class="seed-actions">
+              <input type="text" id="seed" name="seed" maxlength="120" required spellcheck="false" autocomplete="off">
+              <button class="primary-button" type="submit">Generate</button>
+            </div>
+            <button class="secondary-button" id="new-seed" type="button">New seed <span aria-hidden="true">↗</span></button>
+          </form>
+          <div id="wall-summary" class="wall-summary" aria-live="polite"></div>
+          <div id="diagnostic-key" class="diagnostic-key" hidden>
+            <p><i class="key-density"></i> Low to high density</p>
+            <p><i class="key-anchor"></i> Activity anchor</p>
+            <p><i class="key-quiet"></i> Quiet-area anchor</p>
+            <p><i class="key-edge"></i> Region boundary</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="contact" aria-labelledby="sheet-title">
+        <header class="sheet-heading">
+          <h2 id="sheet-title">Contact sheet</h2>
+          <p>12 fixed seeds · Select a study to inspect it.</p>
+        </header>
+        <div class="sheet" id="sheet"></div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+#left, #right { border: 1px solid #bdbbad; }
+#sheet { overflow-x: auto; }
+.integrated-row { display: grid; min-width: 865px; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.4rem; border-top: 1px solid #c8c5b9; padding: 0.55rem 0; }
+.integrated-row h3 { grid-column: 1 / -1; margin: 0; font: 700 0.8rem monospace; }
+.integrated-row .tile { padding: 0.3rem; }
+.integrated-row .tile span { min-height: 2.5em; }
+.integrated-row button[disabled] { cursor: default; }
+.methods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem 1.4rem; }
+.methods article { padding-top: 0.55rem; border-top: 1px solid #c8c5b9; }
+.methods h3 { margin: 0 0 0.25rem; font-size: 0.92rem; }
+.methods p { font-size: 0.86rem; color: #41443a; }
+details { margin-top: 1.25rem; }
+summary { cursor: pointer; font-weight: 600; }
+pre { background: #eae8de; padding: 0.75rem; overflow: auto; }
+@media (max-width: 600px) { .methods { grid-template-columns: 1fr; } }

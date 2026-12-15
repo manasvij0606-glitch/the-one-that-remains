@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparative Compositions · The One That Remains</title>
+  <link rel="stylesheet" href="./src/prototype.css">
+  <link rel="stylesheet" href="./src/comparison.css">
+  <script type="module" src="./src/comparison-view.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><p class="eyebrow">THE ONE THAT REMAINS</p><h1>Comparative Compositions</h1></div>
+      <a href="./scene-contracts.html">Scene and Domain Contracts ↗</a>
+    </header>
+    <section aria-labelledby="inspect">
+      <div class="section-heading"><h2 id="inspect">Inspect a composition</h2><p id="status" role="status"></p></div>
+      <div class="controls">
+        <form id="seed-form"><label for="seed">Seed name or value</label><div class="seed-control"><input id="seed" maxlength="120" required spellcheck="false"><button type="submit">Inspect</button></div></form>
+        <label for="mode">Foundation<select id="mode"></select></label>
+        <button id="randomize" type="button">Randomize</button>
+        <label for="system">Detail and diagnostics<select id="system">
+          <option value="art">Full composition</option>
+          <option value="foundation">Foundation diagnostic</option>
+          <option value="formations">Formation contours</option>
+          <option value="geometry">Geometric masses</option>
+          <option value="cellular">Cellular and branching</option>
+          <option value="repeat">Repeated motifs</option>
+          <option value="grain">Granules and striations</option>
+          <option value="construction">Fine construction</option>
+        </select></label>
+        <label for="zoom">Detail scale<select id="zoom"><option value="1">Full</option><option value="2" selected>2× meso crop</option><option value="4">4× micro crop</option></select></label>
+        <button id="download" type="button">Save 1500 × 1000 PNG</button>
+      </div>
+      <div class="comparison-pair">
+        <figure><figcaption id="art-label"></figcaption><canvas id="art" width="1500" height="1000" role="img" aria-labelledby="art-label"></canvas></figure>
+        <figure><figcaption id="detail-label">Detail</figcaption><canvas id="detail" width="1050" height="700" role="img" aria-labelledby="detail-label"></canvas></figure>
+      </div>
+      <p id="legend" class="subtle"></p>
+      <p id="readout" class="subtle"></p>
+    </section>
+    <section aria-labelledby="contact-heading" class="sheet-section">
+      <h2 id="contact-heading">Contact sheets</h2>
+      <div id="sheets"></div>
+    </section>
+  </main>
+</body>
+</html>
