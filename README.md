@@ -6,7 +6,7 @@
 
 Made by Manasvi Jain · Computational Yours · Srishti Manipal Institute of Art, Design and Technology · 2026–27
 
-[Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/) · [Project identity](identity.md) · [Manifesto](manifesto.md)
+[Project microsite](https://manasvij0606-glitch.github.io/the-one-that-remains/) · [Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/artwork-viewer.html) · [Project identity](identity.md) · [Manifesto](manifesto.md)
 
 ## The Work
 
@@ -40,7 +40,7 @@ Comparing multiple seeds revealed that improvements to local structures did not 
 
 ## The Artwork
 
-[Open the live Artwork Viewer.](https://manasvij0606-glitch.github.io/the-one-that-remains/)
+[Open the live Artwork Viewer.](https://manasvij0606-glitch.github.io/the-one-that-remains/artwork-viewer.html)
 
 The twelve named seeds form a review set for comparing the silhouette, density and internal structure of compositions produced by the same system. Select a name below to open its artwork.
 
@@ -78,7 +78,7 @@ Use Node.js 24 for local preview and a modern browser with JavaScript, Canvas 2D
 node serve.mjs
 ```
 
-Open [the local Artwork Viewer](http://127.0.0.1:8080/). To use another port, supply it as the first argument, for example `node serve.mjs 8787`. No package installation or build step is required.
+Open [the local microsite](http://127.0.0.1:8080/) or go directly to [the Artwork Viewer](http://127.0.0.1:8080/artwork-viewer.html). To use another port, supply it as the first argument, for example `node serve.mjs 8787`. No package installation or build step is required.
 
 - **Choose and share a seed.** Select a named preset or enter a whole number from **0 to 999999** and choose **Load seed**. The numeric values in the table reproduce their corresponding presets. **Randomize** skips the current value and the twelve reserved preset values. Copy the URL to replay the composition. Legacy named URLs and earlier `wall-…` Randomize links still resolve.
 - **Inspect the composition.** The complete artwork stays on the left. The right panel offers 13 modes and **Full**, **2×** and **4×** scales. Click the complete artwork to set the inspection focus. A click switches Full to **2×** and keeps **2×** or **4×** if already selected. Loading a seed recentres the inspection and restores Full. On narrow screens, the panels stack with the full artwork first.
@@ -86,7 +86,7 @@ Open [the local Artwork Viewer](http://127.0.0.1:8080/). To use another port, su
 
 ## Repository
 
-[`index.html`](index.html) is the static entry point. It opens [`artwork-viewer.html`](artwork-viewer.html) with the URL’s query and fragment intact. `artwork-viewer.html` defines the interface and loads its styles and JavaScript. [`serve.mjs`](serve.mjs) serves the production files for local preview.
+[`index.html`](index.html) opens the [microsite](microsite/index.html). Existing homepage links with a seed still open [`artwork-viewer.html`](artwork-viewer.html) with the URL’s query and fragment intact. [`serve.mjs`](serve.mjs) serves the microsite and viewer for local preview.
 
 The [`src/` directory](src/) contains the production modules and their shared helpers:
 
@@ -97,4 +97,4 @@ The [`src/` directory](src/) contains the production modules and their shared he
 
 Earlier comparisons and experimental pages remain in the local research archive.
 
-[Project identity](identity.md) · [Manifesto](manifesto.md) · [Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/)
+[Project identity](identity.md) · [Manifesto](manifesto.md) · [Live artwork](https://manasvij0606-glitch.github.io/the-one-that-remains/artwork-viewer.html)

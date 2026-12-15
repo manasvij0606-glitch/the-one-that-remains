@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Artwork Viewer · The One That Remains</title>
-  <script>location.replace("./artwork-viewer.html" + location.search + location.hash);</script>
+  <title>The One That Remains · Manasvi Jain</title>
+  <script>
+    const hasArtworkSeed = new URLSearchParams(location.search).has("seed");
+    const destination = hasArtworkSeed ? "./artwork-viewer.html" : "./microsite/";
+    location.replace(destination + location.search + location.hash);
+  </script>
 </head>
 <body>
-  <p><a href="./artwork-viewer.html">Open the Artwork Viewer</a></p>
+  <p><a href="./microsite/">Open The One That Remains</a></p>
 </body>
 </html>
